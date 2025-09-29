@@ -1,0 +1,122 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0; 
+    background-color: #f7f7f7; 
+    color: #333; 
+    display: flex; 
+    justify-content: center;
+    min-height: 100vh; 
+}
+
+.Mis_Datos {
+    max-width: 800px;
+    width: 90%;
+    margin: 40px 0;
+    padding: 50px;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+
+.Información_personal {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd; 
+    margin-bottom: 30px;
+}
+
+.foto_perfil {
+    display: flex;
+    align-items: center;
+}
+
+.foto {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+h2 { 
+    color: #222; 
+    margin: 0;
+    font-size: 2.0em;
+    text-transform: uppercase;
+}
+
+.nombre_datos {
+    display: block; 
+}
+
+.datos_personales {
+    margin-top: 5px; 
+}
+
+.datos_personales p {
+    margin: 1px 0; 
+    font-size: 0.85em; 
+    color: #666; 
+}
+
+
+.Estudios_realizados, .Experiencia_Laboral, .Capacitaciones, .Referencias_Personales {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.Referencias_Personales:last-of-type { 
+    border-bottom: none;
+}
+
+.Estudios_realizados h2, .Experiencia_Laboral h2, .Capacitaciones h2, .Referencias_Personales h2 {
+    color: #555;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    color: #333;
+    margin: 0 0 3px 0;
+    font-size: 1.05em;
+    font-weight: bold;
+}
+
+.item p, .item li {
+    margin: 3px 0;
+    font-size: 0.9em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px 0;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    color: #333;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    font-weight: bold;
+    border-bottom: 2px solid #ddd;
+}
